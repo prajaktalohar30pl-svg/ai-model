@@ -1,0 +1,32 @@
+[
+  {
+    "id": "python",
+    "name": "Python Programming",
+    "description": "Learn the fundamentals of Python and build practical programs.",
+    "topics": ["Variables and data types", "Functions", "Object-oriented programming"]
+  },
+  {
+    "id": "operating-systems",
+    "name": "Operating Systems",
+    "description": "Understand how operating systems manage hardware and software resources.",
+    "topics": ["Processes and threads", "Memory management", "Scheduling"]
+  },
+  {
+    "id": "dbms",
+    "name": "Database Management Systems",
+    "description": "Explore how data is organized, queried, and kept consistent.",
+    "topics": ["SQL", "Normalization", "Transactions"]
+  },
+  {
+    "id": "java",
+    "name": "Java Programming",
+    "description": "Study Java syntax, object-oriented design, and application basics.",
+    "topics": ["Classes and objects", "Inheritance", "Collections"]
+  },
+  {
+    "id": "computer-networks",
+    "name": "Computer Networks",
+    "description": "Learn how devices exchange information across networks.",
+    "topics": ["OSI model", "TCP/IP", "Routing"]
+  }
+]
